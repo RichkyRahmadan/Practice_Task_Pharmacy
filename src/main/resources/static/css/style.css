@@ -1,0 +1,38 @@
+body.centered-page {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+body.padded-page {
+    padding: 3rem;
+    background-color: #ffffff;
+}
+
+.card-auth {
+    width: 400px;
+    background-color: #d1e7dd;
+    padding: 1.5rem;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+    border: none;
+    border-radius: 10px;
+}
+
+.card-content {
+    padding: 1.5rem;
+    border: 2px solid #198754;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+    border-radius: 10px;
+}
+
+.card-wide {
+    width: 600px;
+    background-color: #d1e7dd;
+}
+
+.table-header-custom {
+    background-color: #198754;
+    color: white;
+}
